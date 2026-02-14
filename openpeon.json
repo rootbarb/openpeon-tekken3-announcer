@@ -1,0 +1,117 @@
+{
+  "cesp_version": "1.0",
+  "name": "tekken3_announcer",
+  "display_name": "Announcer (Tekken 3)",
+  "version": "1.0.0",
+  "author": {
+    "name": "lukasbarbagallo",
+    "github": "lukasbarbagallo"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/Fight.wav",
+          "label": "Fight!",
+          "sha256": "a52e690c230ddeee8bf53f25d4407f82e64134477cc6c4ee2802eb7a017ac919"
+        },
+        {
+          "file": "sounds/KingOfIronFistTournament.wav",
+          "label": "The King of Iron Fist Tournament!",
+          "sha256": "4aa25f528b86795a6d94c1debdba83428e27c0888226c7cfdffd44bc6618553b"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/Round.wav",
+          "label": "Round...",
+          "sha256": "55492740cc31d10bb53ea55b0332bfb0f847576dbffe47c481ad80345f5f2301"
+        },
+        {
+          "file": "sounds/Fight.wav",
+          "label": "Fight!",
+          "sha256": "a52e690c230ddeee8bf53f25d4407f82e64134477cc6c4ee2802eb7a017ac919"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/YouWin.wav",
+          "label": "You win!",
+          "sha256": "2c6b299b26694a3b747c39e18aa1703b57ecc336fd4355500a91dfdb6cdb1812"
+        },
+        {
+          "file": "sounds/Perfect.wav",
+          "label": "Perfect!",
+          "sha256": "8f0c79302913273c36f02dc3d382dad6643c0f595abcd8a1091864b6550f59d0"
+        },
+        {
+          "file": "sounds/Great.wav",
+          "label": "Great!",
+          "sha256": "8055a3af0c775fc62e1e25fae89eb82ed0cc2074ab908dcd711ddb5cabab2b94"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/KO.wav",
+          "label": "K.O.!",
+          "sha256": "53a99f3233f27a0ae533f647fa8c7f3ba4b0476fb4e442c90a45a8564d4f31e9"
+        },
+        {
+          "file": "sounds/DoubleKO.wav",
+          "label": "Double K.O.!",
+          "sha256": "bca3fd267e0a45d5811cd2e2653ad1002c7378bbed71a73c2e036767dd6c0515"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/Continue.wav",
+          "label": "Continue?",
+          "sha256": "2b2b0c8a84010dc6361fdb295e21a9414e2e3674c4c0447e1654221eff59c9e2"
+        },
+        {
+          "file": "sounds/Round.wav",
+          "label": "Round...",
+          "sha256": "55492740cc31d10bb53ea55b0332bfb0f847576dbffe47c481ad80345f5f2301"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/TimeUp.wav",
+          "label": "Time up!",
+          "sha256": "f69a5fda7e4030691dd570d3a3d395201d62c7d751c9b5e76c771b9bd359e43f"
+        },
+        {
+          "file": "sounds/GameOver.wav",
+          "label": "Game over!",
+          "sha256": "fa681771d08fc92e97998bca3837847b7a646fd5d94128543fde72707f651bba"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/YouLose.wav",
+          "label": "You lose!",
+          "sha256": "f97c54a2421384413b3df71c48e0149af076a312b2c2282df3a5074c5f7b3f4f"
+        },
+        {
+          "file": "sounds/Chicken.wav",
+          "label": "Chicken!",
+          "sha256": "f53721ccb549933174e68954f6023886cdf3e3295733f7d2929e1050dc5b3aad"
+        }
+      ]
+    }
+  }
+}
