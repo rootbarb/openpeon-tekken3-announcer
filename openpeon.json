@@ -18,25 +18,14 @@
           "sha256": "a52e690c230ddeee8bf53f25d4407f82e64134477cc6c4ee2802eb7a017ac919"
         },
         {
-          "file": "sounds/KingOfIronFistTournament.wav",
-          "label": "The King of Iron Fist Tournament!",
-          "sha256": "4aa25f528b86795a6d94c1debdba83428e27c0888226c7cfdffd44bc6618553b"
+          "file": "sounds/Chicken.wav",
+          "label": "Chicken!",
+          "sha256": "f53721ccb549933174e68954f6023886cdf3e3295733f7d2929e1050dc5b3aad"
         }
       ]
     },
     "task.acknowledge": {
-      "sounds": [
-        {
-          "file": "sounds/Round.wav",
-          "label": "Round...",
-          "sha256": "55492740cc31d10bb53ea55b0332bfb0f847576dbffe47c481ad80345f5f2301"
-        },
-        {
-          "file": "sounds/Fight.wav",
-          "label": "Fight!",
-          "sha256": "a52e690c230ddeee8bf53f25d4407f82e64134477cc6c4ee2802eb7a017ac919"
-        }
-      ]
+      "sounds": []
     },
     "task.complete": {
       "sounds": [
@@ -105,11 +94,6 @@
           "file": "sounds/YouLose.wav",
           "label": "You lose!",
           "sha256": "f97c54a2421384413b3df71c48e0149af076a312b2c2282df3a5074c5f7b3f4f"
-        },
-        {
-          "file": "sounds/Chicken.wav",
-          "label": "Chicken!",
-          "sha256": "f53721ccb549933174e68954f6023886cdf3e3295733f7d2929e1050dc5b3aad"
         }
       ]
     }
